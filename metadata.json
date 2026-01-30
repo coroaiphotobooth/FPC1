@@ -1,0 +1,7 @@
+{
+  "name": "PHOTOBOOTH DAN VIDEOBOOTH 2 v9.2",
+  "description": "penambahan fitur print",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
